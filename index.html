@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vardhman Solutions - Education Consultancy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(135deg,#0047AB,#007BFF);
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:70px;
+height:70px;
+border-radius:50%;
+background:white;
+padding:5px;
+}
+
+.logo h1{
+font-size:28px;
+}
+
+.search-box{
+display:flex;
+}
+
+.search-box input{
+padding:12px;
+width:280px;
+border:none;
+outline:none;
+border-radius:30px 0 0 30px;
+}
+
+.search-box button{
+padding:12px 20px;
+border:none;
+background:#ff9800;
+color:white;
+cursor:pointer;
+border-radius:0 30px 30px 0;
+font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+padding:80px 8%;
+text-align:center;
+background:white;
+}
+
+.hero h2{
+font-size:48px;
+color:#0047AB;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+color:#555;
+max-width:900px;
+margin:auto;
+}
+
+.hero-btn{
+margin-top:30px;
+}
+
+.hero-btn a{
+padding:14px 30px;
+background:#0047AB;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+}
+
+/* About */
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+color:#0047AB;
+margin-bottom:40px;
+}
+
+.about{
+text-align:center;
+line-height:1.8;
+font-size:18px;
+}
+
+/* Services */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#0047AB;
+margin-bottom:15px;
+}
+
+/* Universities */
+
+.uni-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.uni{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+font-weight:600;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Query Box */
+
+.query{
+background:#0047AB;
+color:white;
+text-align:center;
+padding:70px 8%;
+}
+
+.query form{
+max-width:700px;
+margin:auto;
+}
+
+.query input,
+.query textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+.query button{
+padding:15px 35px;
+background:#ff9800;
+border:none;
+color:white;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:#001f4d;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.page-links{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-top:30px;
+}
+
+.page-links a{
+background:#0047AB;
+color:white;
+padding:12px 20px;
+text-decoration:none;
+border-radius:25px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<img src="ide.jpeg" alt="Logo">
+<div>
+<h1>Vardhman Solutions</h1>
+<p>Education Consultancy Since 2021</p>
+</div>
+</div>
+
+<div class="search-box">
+<input type="text" placeholder="Search Services">
+<button>Search</button>
+</div>
+
+</header>
+
+<section class="hero">
+<h2>Your Trusted Education Partner</h2>
+
+<p>
+Providing Admission Guidance, Study Material, Assignments,
+Projects, Practical Files, Question Banks, Guess Papers and
+Academic Support Services since 2021.
+Helping hundreds of students achieve their educational goals.
+</p>
+
+<div class="hero-btn">
+<a href="#services">Explore Services</a>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+Vardhman Solutions is a leading education consultancy helping
+students with admissions, examinations, assignments,
+study material and academic support.
+
+We provide guidance for students from:
+
+<b>IGNOU, CCSU, DU SOL, Subharti University</b>
+
+and Boards like:
+
+<b>NIOS, CBSE Board and UP Board.</b>
+
+Serving students successfully since 2021.
+
+</div>
+</section>
+
+<section class="section" id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Admission Guidance</h3>
+<p>Complete admission support for Universities and Boards.</p>
+</div>
+
+<div class="card">
+<h3>Study Material</h3>
+<p>Latest books, notes and learning resources.</p>
+</div>
+
+<div class="card">
+<h3>Assignments</h3>
+<p>Handwritten and typed assignments available.</p>
+</div>
+
+<div class="card">
+<h3>Question Banks</h3>
+<p>Important questions and solved papers.</p>
+</div>
+
+<div class="card">
+<h3>Guess Papers</h3>
+<p>Exam-oriented guess papers for better preparation.</p>
+</div>
+
+<div class="card">
+<h3>Projects & Practicals</h3>
+<p>Professional project files and practical records.</p>
+</div>
+
+</div>
+
+<div class="page-links">
+
+<a href="ignou.html">IGNOU Services</a>
+
+<a href="ccsu.html">CCSU Services</a>
+
+<a href="dusol.html">DU SOL Services</a>
+
+<a href="nios.html">NIOS Services</a>
+
+<a href="cbse.html">CBSE Services</a>
+
+<a href="upboard.html">UP Board Services</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Universities & Boards</h2>
+
+<div class="uni-list">
+
+<div class="uni">IGNOU</div>
+<div class="uni">CCSU</div>
+<div class="uni">DU SOL</div>
+<div class="uni">Subharti University</div>
+<div class="uni">NIOS</div>
+<div class="uni">CBSE Board</div>
+<div class="uni">UP Board</div>
+
+</div>
+
+</section>
+
+<section class="query">
+
+<h2>Send Your Query</h2>
+
+<form onsubmit="sendWhatsapp(); return false;">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="text" id="phone" placeholder="Phone Number" required>
+
+<textarea id="message"
+rows="5"
+placeholder="Write Your Query Here..."
+required></textarea>
+
+<button type="submit">
+Send on WhatsApp
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+© 2025 Vardhman Solutions |
+Education Consultancy & Student Support Services
+
+</footer>
+
+<script>
+
+function sendWhatsapp(){
+
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let message=document.getElementById("message").value;
+
+let whatsappNumber="917065670152"; // Replace with your WhatsApp Number
+
+let text=
+"New Website Query%0A%0A"+
+"Name: "+name+"%0A"+
+"Phone: "+phone+"%0A"+
+"Message: "+message;
+
+window.open(
+"https://wa.me/"+917065670152"?text="HELLO SIR I want a help ,
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
